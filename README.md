@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="sharingan.svg" alt="Sharingan awakening" width="400" />
+<img src="sharingan.svg" alt="Sharingan awakening" width="200" />
 
 <br/>
 
