@@ -1,6 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" width="400" height="480">
   <style>
-    @keyframes eyeIn { 0%,70% {opacity:0} 80%,100% {opacity:1} }
     @keyframes t1 { 0%,50% {opacity:1} 50.1%,100% {opacity:0} }
     @keyframes t2 { 0%,16% {opacity:0} 17%,50% {opacity:1} 50.1%,100% {opacity:0} }
     @keyframes t3 { 0%,33% {opacity:0} 34%,50% {opacity:1} 50.1%,100% {opacity:0} }
@@ -15,7 +14,7 @@
     .mk { animation: mk 12s infinite; }
     .su { animation: su 12s infinite; }
     .halo { animation: glow 12s infinite; }
-    .eye { animation: breathe 3s ease-in-out infinite; transform-origin: 200px 160px; }
+    .eyes { animation: breathe 3s ease-in-out infinite; transform-origin: 200px 130px; }
     .blade { animation: flicker 1.6s ease-in-out infinite; }
   </style>
   <defs>
@@ -34,42 +33,61 @@
     <linearGradient id="blade" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#e6d4ff" stop-opacity="0"/><stop offset="50%" stop-color="#c58cff"/><stop offset="100%" stop-color="#ffffff"/>
     </linearGradient>
-    <clipPath id="eyeClip"><path d="M60 160 Q200 70 340 160 Q200 250 60 160 Z"/></clipPath>
+    <clipPath id="clipL"><path d="M30 130 Q110 60 190 130 Q110 200 30 130 Z"/></clipPath>
+    <clipPath id="clipR"><path d="M210 130 Q290 60 370 130 Q290 200 210 130 Z"/></clipPath>
     <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
   </defs>
 
   <rect width="400" height="480" fill="#000"/>
 
-  <g class="eye">
-    <ellipse cx="200" cy="160" rx="170" ry="110" fill="url(#eyeGlow)"/>
-    <path d="M60 160 Q200 70 340 160 Q200 250 60 160 Z" fill="url(#sclera)"/>
-    <g clip-path="url(#eyeClip)">
-      <circle cx="200" cy="160" r="60" fill="url(#iris)"/>
-      <circle cx="200" cy="160" r="60" fill="none" stroke="#2a0000" stroke-width="3"/>
-      <circle cx="200" cy="160" r="14" fill="#000"/>
-      <circle cx="194" cy="154" r="5" fill="#fff" opacity=".8"/>
-      <g class="t1"><circle cx="200" cy="122" r="8" fill="#000"/><path d="M200 114 Q208 110 206 100" stroke="#000" stroke-width="5" fill="none" stroke-linecap="round"/></g>
-      <g class="t2" transform="rotate(120 200 160)"><circle cx="200" cy="122" r="8" fill="#000"/><path d="M200 114 Q208 110 206 100" stroke="#000" stroke-width="5" fill="none" stroke-linecap="round"/></g>
-      <g class="t3" transform="rotate(240 200 160)"><circle cx="200" cy="122" r="8" fill="#000"/><path d="M200 114 Q208 110 206 100" stroke="#000" stroke-width="5" fill="none" stroke-linecap="round"/></g>
+  <g class="eyes">
+    <!-- Left eye -->
+    <ellipse cx="110" cy="130" rx="95" ry="60" fill="url(#eyeGlow)"/>
+    <path d="M30 130 Q110 60 190 130 Q110 200 30 130 Z" fill="url(#sclera)"/>
+    <g clip-path="url(#clipL)">
+      <circle cx="110" cy="130" r="40" fill="url(#iris)"/>
+      <circle cx="110" cy="130" r="40" fill="none" stroke="#2a0000" stroke-width="3"/>
+      <circle cx="110" cy="130" r="9" fill="#000"/>
+      <circle cx="105" cy="125" r="3.5" fill="#fff" opacity=".8"/>
+      <g class="t1"><circle cx="110" cy="103" r="6" fill="#000"/><path d="M110 97 Q116 94 115 86" stroke="#000" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+      <g class="t2" transform="rotate(120 110 130)"><circle cx="110" cy="103" r="6" fill="#000"/><path d="M110 97 Q116 94 115 86" stroke="#000" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+      <g class="t3" transform="rotate(240 110 130)"><circle cx="110" cy="103" r="6" fill="#000"/><path d="M110 97 Q116 94 115 86" stroke="#000" stroke-width="4" fill="none" stroke-linecap="round"/></g>
       <g class="mk" fill="#000">
-        <path d="M200 160 Q228 118 258 122 Q240 146 200 160 Z"/>
-        <path d="M200 160 Q228 118 258 122 Q240 146 200 160 Z" transform="rotate(120 200 160)"/>
-        <path d="M200 160 Q228 118 258 122 Q240 146 200 160 Z" transform="rotate(240 200 160)"/>
+        <path d="M110 130 Q132 96 158 100 Q142 118 110 130 Z"/>
+        <path d="M110 130 Q132 96 158 100 Q142 118 110 130 Z" transform="rotate(120 110 130)"/>
+        <path d="M110 130 Q132 96 158 100 Q142 118 110 130 Z" transform="rotate(240 110 130)"/>
       </g>
     </g>
-    <path d="M55 158 Q200 60 345 158" fill="none" stroke="#000" stroke-width="7"/>
-    <path d="M60 160 Q200 252 340 160" fill="none" stroke="#000" stroke-width="5" opacity=".7"/>
+    <path d="M25 128 Q110 45 195 128" fill="none" stroke="#000" stroke-width="6"/>
+
+    <!-- Right eye -->
+    <ellipse cx="290" cy="130" rx="95" ry="60" fill="url(#eyeGlow)"/>
+    <path d="M210 130 Q290 60 370 130 Q290 200 210 130 Z" fill="url(#sclera)"/>
+    <g clip-path="url(#clipR)">
+      <circle cx="290" cy="130" r="40" fill="url(#iris)"/>
+      <circle cx="290" cy="130" r="40" fill="none" stroke="#2a0000" stroke-width="3"/>
+      <circle cx="290" cy="130" r="9" fill="#000"/>
+      <circle cx="285" cy="125" r="3.5" fill="#fff" opacity=".8"/>
+      <g class="t1"><circle cx="290" cy="103" r="6" fill="#000"/><path d="M290 97 Q296 94 295 86" stroke="#000" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+      <g class="t2" transform="rotate(120 290 130)"><circle cx="290" cy="103" r="6" fill="#000"/><path d="M290 97 Q296 94 295 86" stroke="#000" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+      <g class="t3" transform="rotate(240 290 130)"><circle cx="290" cy="103" r="6" fill="#000"/><path d="M290 97 Q296 94 295 86" stroke="#000" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+      <g class="mk" fill="#000">
+        <path d="M290 130 Q312 96 338 100 Q322 118 290 130 Z"/>
+        <path d="M290 130 Q312 96 338 100 Q322 118 290 130 Z" transform="rotate(120 290 130)"/>
+        <path d="M290 130 Q312 96 338 100 Q322 118 290 130 Z" transform="rotate(240 290 130)"/>
+      </g>
+    </g>
+    <path d="M205 128 Q290 45 375 128" fill="none" stroke="#000" stroke-width="6"/>
   </g>
 
+  <!-- Susanoo figure -->
   <g class="su">
     <ellipse class="halo" cx="200" cy="360" rx="190" ry="140" fill="#7a3cff" filter="url(#blur)"/>
     <path d="M160 300 Q90 250 60 330 Q90 340 110 420 Q150 360 170 350 Z" fill="#3d1a9e" opacity=".75"/>
     <path d="M240 300 Q310 250 340 330 Q310 340 290 420 Q250 360 230 350 Z" fill="#3d1a9e" opacity=".75"/>
     <circle cx="200" cy="300" r="22" fill="url(#purple)"/>
-    <path d="M182 290 Q192 262 200 276 Q208 262 218 290" fill="#d9b8ff" opacity=".7"/>
     <circle cx="200" cy="292" r="5" fill="#ffd27a"/>
     <path d="M168 325 Q200 316 232 325 L252 480 L148 480 Z" fill="url(#purple)" opacity=".9"/>
-    <path d="M168 335 Q128 360 118 392" stroke="#7a3cff" stroke-width="16" fill="none" stroke-linecap="round"/>
     <path class="blade" d="M92 330 L20 280" stroke="url(#blade)" stroke-width="10" stroke-linecap="round"/>
     <path class="blade" d="M262 330 L340 270" stroke="url(#blade)" stroke-width="10" stroke-linecap="round"/>
   </g>
