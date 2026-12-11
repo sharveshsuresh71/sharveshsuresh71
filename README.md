@@ -1,5 +1,11 @@
 <div align="center">
 
+**🏴‍☠️ SHARK PIRATES** · **SHARVESH SURESH · CAPTAIN OF THE SHARK PIRATES**
+
+*One crew. One ship. One adventure.*
+
+<br/>
+
 <a href="https://sharveshsuresh71.github.io/sharveshsuresh71/">
   <img src="sharingan.svg" alt="Sharingan awakening" width="200" />
 </a>
@@ -11,10 +17,6 @@
 </a>
 
 <br/>
-
-**🏴‍☠️ SHARK PIRATES** · **SHARVESH SURESH · CAPTAIN OF THE SHARK PIRATES**
-
-*One crew. One ship. One adventure.*
 
 **👍 LIKE · ➕ [FOLLOW ME](https://github.com/sharveshsuresh71)**
 
