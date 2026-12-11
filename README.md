@@ -3,7 +3,7 @@
 <h1>🏴‍☠️ SHARK PIRATES 🦈</h1>
 <div align="center">
 
-**👁️ [Click here to awaken the Sharingan](https://sharveshsuresh71.github.io/sharveshsuresh71/eye.html)**
+<img src="sharingan.svg" alt="Sharingan awakening" width="400" />
 
 **👍 LIKE · ➕ [FOLLOW ME](https://github.com/sharveshsuresh71)**
 
