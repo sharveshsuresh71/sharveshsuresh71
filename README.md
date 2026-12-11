@@ -3,7 +3,7 @@
 <h1>🏴‍☠️ SHARK PIRATES 🦈</h1>
 <div align="center">
 
-<img src="sharingan.svg" alt="Sharingan awakening" width="400" />
+<img src="susanoo.png" alt="Susanoo" width="500" />
 
 **👍 LIKE · ➕ [FOLLOW ME](https://github.com/sharveshsuresh71)**
 
